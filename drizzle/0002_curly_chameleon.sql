@@ -1,0 +1,1 @@
+ALTER TABLE `auth_user` MODIFY COLUMN `role` varchar(32) NOT NULL DEFAULT 'user';
